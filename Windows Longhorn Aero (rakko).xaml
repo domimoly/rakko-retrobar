@@ -396,7 +396,7 @@
     </RadialGradientBrush>
 
     <BitmapImage x:Key="StartButtonImage"
-                 UriSource="../Resources/startlhaerobutton.png" />
+                 UriSource="rakko_icon.png" />
     <BitmapImage x:Key="ShowDesktopIconImageSmall"
                  UriSource="../Resources/desktopxp-sm.png" />
     <BitmapImage x:Key="ShowDesktopIconImageLarge"
@@ -1151,7 +1151,7 @@
         <Setter Property="Margin"
                 Value="0,0,3,0" />
         <Setter Property="Width"
-                Value="78" />
+                Value="66" />
         <Setter Property="Height"
                 Value="30" />
         <Setter Property="HorizontalAlignment"
