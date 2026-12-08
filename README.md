@@ -1,7 +1,5 @@
 # rakko-retrobar
 
-*rakko (ラッコ) means sea otter in Japanese.*
-
 A theme for [RetroBar](https://github.com/dremin/RetroBar), "Windows Longhorn Aero (rakko)", with icon-only taskbar buttons, centered, and a preview window that shows the app icon and name.
 
 ![taskbar](rakko.png)
