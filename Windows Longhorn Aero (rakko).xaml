@@ -3,7 +3,7 @@
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
 
     <!-- Based on "Windows Longhorn Aero" from RetroBar (dremin/RetroBar, Apache 2.0).
-         Modified by domimoly: icon-only buttons, centered, preview with icon + name. -->
+         Modified by domimoly: icon-only buttons, centered, preview with icon + name, pastel colors. -->
 
     <system:Double x:Key="TaskbarHeight">30</system:Double>
     <system:Double x:Key="TaskbarRowHeight">30</system:Double>
@@ -163,95 +163,94 @@
     </RadialGradientBrush>
 
     <SolidColorBrush x:Key="TaskButtonOuterBorderHover" Color="#66000000" />
-    <SolidColorBrush x:Key="TaskButtonInnerHorizontalBorderHover" Color="#80ffffff" />
+    <SolidColorBrush x:Key="TaskButtonInnerHorizontalBorderHover" Color="#4dffffff" />
     <LinearGradientBrush x:Key="TaskButtonInnerVerticalBorderHover"
                          StartPoint="0,0"
                          EndPoint="0,1">
-        <GradientStop Color="#80ffffff"
+        <GradientStop Color="#4dffffff"
                       Offset="0.0" />
-        <GradientStop Color="#80ffffff"
+        <GradientStop Color="#4dffffff"
                       Offset="0.5" />
         <GradientStop Color="#00ffffff"
                       Offset="0.75" />
-        <GradientStop Color="#80ffffff"
+        <GradientStop Color="#4dffffff"
                       Offset="1.0" />
     </LinearGradientBrush>
     <LinearGradientBrush x:Key="TaskButtonBackgroundHover"
                          StartPoint="0,0"
                          EndPoint="0,1">
-        <GradientStop Color="#80ffffff"
+        <!-- Hover: pink -->
+        <GradientStop Color="#E8C2C5"
                       Offset="0.0" />
-        <GradientStop Color="#66ffffff"
-                      Offset="0.1" />
-        <GradientStop Color="#66ffffff"
-                      Offset="0.6" />
-        <GradientStop Color="Transparent"
-                      Offset="0.6" />
+        <GradientStop Color="#DA9EA3"
+                      Offset="0.15" />
+        <GradientStop Color="#DA9EA3"
+                      Offset="1.0" />
     </LinearGradientBrush>
     <RadialGradientBrush x:Key="TaskButtonBottomBackgroundHover"
                          GradientOrigin="0.5,1.7"
                          RadiusX="1.5"
                          RadiusY="0.6">
-        <GradientStop Color="#4dffffff"
+        <GradientStop Color="#26ffffff"
                       Offset="0.0" />
-        <GradientStop Color="#4dffffff"
+        <GradientStop Color="#26ffffff"
                       Offset="0.5" />
         <GradientStop Color="Transparent"
                       Offset="0.5" />
     </RadialGradientBrush>
 
     <SolidColorBrush x:Key="TaskButtonOuterBorderActive" Color="#4d000000" />
-    <SolidColorBrush x:Key="TaskButtonInnerHorizontalBorderActive" Color="#80ffffff" />
+    <SolidColorBrush x:Key="TaskButtonInnerHorizontalBorderActive" Color="#4dffffff" />
     <LinearGradientBrush x:Key="TaskButtonInnerVerticalBorderActive"
                          StartPoint="0,0"
                          EndPoint="0,1">
-        <GradientStop Color="#80ffffff"
+        <GradientStop Color="#4dffffff"
                       Offset="0.0" />
-        <GradientStop Color="#80ffffff"
+        <GradientStop Color="#4dffffff"
                       Offset="0.5" />
         <GradientStop Color="#00ffffff"
                       Offset="0.75" />
-        <GradientStop Color="#80ffffff"
+        <GradientStop Color="#4dffffff"
                       Offset="1.0" />
     </LinearGradientBrush>
     <LinearGradientBrush x:Key="TaskButtonBackgroundActive"
                          StartPoint="0,0"
                          EndPoint="0,1">
-        <GradientStop Color="#80ffffff"
+        <!-- Active and pressed: light blue -->
+        <GradientStop Color="#C0DDEA"
                       Offset="0.0" />
-        <GradientStop Color="#66ffffff"
-                      Offset="0.1" />
-        <GradientStop Color="#66ffffff"
-                      Offset="0.6" />
-        <GradientStop Color="#33ffffff"
-                      Offset="0.6" />
+        <GradientStop Color="#9EC6DA"
+                      Offset="0.15" />
+        <GradientStop Color="#9EC6DA"
+                      Offset="1.0" />
     </LinearGradientBrush>
     <RadialGradientBrush x:Key="TaskButtonBottomBackgroundActive"
                          GradientOrigin="0.5,1.7"
                          RadiusX="1.5"
                          RadiusY="0.6">
-        <GradientStop Color="#4dffffff"
+        <GradientStop Color="#26ffffff"
                       Offset="0.0" />
-        <GradientStop Color="#4dffffff"
+        <GradientStop Color="#26ffffff"
                       Offset="0.5" />
         <GradientStop Color="Transparent"
                       Offset="0.5" />
     </RadialGradientBrush>
 
     <SolidColorBrush x:Key="TaskButtonOuterBorderFlashing" Color="#99000000" />
-    <SolidColorBrush x:Key="TaskButtonInnerTopBorderFlashing" Color="#ea9437" />
-    <SolidColorBrush x:Key="TaskButtonInnerBottomBorderFlashing" Color="#ce7a1f" />
-    <SolidColorBrush x:Key="TaskButtonInnerVerticalBorderFlashing" Color="#e1a25d" />
+    <SolidColorBrush x:Key="TaskButtonInnerTopBorderFlashing" Color="#a9cbda" />
+    <SolidColorBrush x:Key="TaskButtonInnerBottomBorderFlashing" Color="#6b9db3" />
+    <SolidColorBrush x:Key="TaskButtonInnerVerticalBorderFlashing" Color="#8db6c8" />
     <LinearGradientBrush x:Key="TaskButtonBackgroundFlashing"
                          StartPoint="0,0"
                          EndPoint="0,1">
-        <GradientStop Color="#fae6d1"
+        <!-- Flashing: stronger blue -->
+        <GradientStop Color="#c4e0ec"
                       Offset="0.0" />
-        <GradientStop Color="#eea95f"
+        <GradientStop Color="#8db6c8"
                       Offset="0.2" />
-        <GradientStop Color="#e9902f"
+        <GradientStop Color="#7aa9be"
                       Offset="0.6" />
-        <GradientStop Color="#99e9902f"
+        <GradientStop Color="#997aa9be"
                       Offset="1.0" />
     </LinearGradientBrush>
 
